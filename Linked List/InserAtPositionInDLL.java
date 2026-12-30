@@ -8,7 +8,7 @@ class Node {
     }
 }
 
-public class InserAtPositionInDLL{
+public class InsertAtPositionInDLL{
 
     public static Node insertAtPosition(Node head, int data, int position) {
 
@@ -41,11 +41,7 @@ public class InserAtPositionInDLL{
             temp = temp.next;
         }
 
-        if (temp == null) {
-            System.out.println("Invalid Position");
-            return head;
-        }
-
+       
         Node newNode = new Node(data);
 
         newNode.next = temp.next;
